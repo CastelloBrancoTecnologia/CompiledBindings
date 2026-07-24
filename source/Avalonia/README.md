@@ -2,6 +2,16 @@
 
 The Avalonia adapter follows the same architecture as the original WPF, Xamarin, MAUI, UWP, and WinUI implementations. It reuses `CompiledBindings.Core`; it does not wrap Avalonia's native `CompiledBinding` and does not replace the Avalonia AXAML compiler.
 
+## Installation
+
+The preview package is published on [NuGet](https://www.nuget.org/packages/CompiledBindings.Avalonia/1.0.19.11-preview.1):
+
+```sh
+dotnet add package CompiledBindings.Avalonia --version 1.0.19.11-preview.1
+```
+
+This is a preview release. Pin the version while evaluating it and review the release notes before upgrading.
+
 ## Build pipeline
 
 1. `CompiledBindings.Avalonia.targets` reads `@(AvaloniaXaml)` before `CoreCompile`.
