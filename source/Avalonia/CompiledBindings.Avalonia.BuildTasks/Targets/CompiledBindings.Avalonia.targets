@@ -95,7 +95,7 @@
 
   <Target Name="AvaloniaCompiledBindingsProcessAssembly"
           AfterTargets="CompileAvaloniaXaml"
-          Condition="'$(DesignTimeBuild)' != 'True' and Exists('$(TargetPath)')">
+          Condition="'$(DesignTimeBuild)' != 'True' and Exists('@(IntermediateAssembly)')">
     <ProcessAssemblyTask ReferenceAssemblies="@(ReferencePath)"
                          TargetAssembly="@(IntermediateAssembly)"
                          DebugType="$(DebugType)" />
