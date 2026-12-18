@@ -8,7 +8,21 @@
 
 <b>CompiledBindings.WinUI</b> [![NuGet version (CompiledBindings.WinUI)](https://img.shields.io/nuget/v/CompiledBindings.WinUI)](https://www.nuget.org/packages/CompiledBindings.WinUI/)
 
-This library provides {x:Bind} Markup Extension for WPF, MAUI and Xamarin Forms. You can read about {x:Bind} Markup Extension for UWP [here](https://docs.microsoft.com/en-us/windows/uwp/xaml-platform/x-bind-markup-extension). Most functionality of {x:Bind} for UWP and also many other features are supported.
+<b>CompiledBindings.Avalonia</b> [![NuGet version (CompiledBindings.Avalonia)](https://img.shields.io/nuget/v/CompiledBindings.Avalonia)](https://www.nuget.org/packages/CompiledBindings.Avalonia/1.0.19.11-preview.1)
+
+This library provides the {x:Bind} Markup Extension for WPF, MAUI, Xamarin Forms, WinUI, and Avalonia. You can read about the {x:Bind} Markup Extension for UWP [here](https://docs.microsoft.com/en-us/windows/uwp/xaml-platform/x-bind-markup-extension). Most functionality of {x:Bind} for UWP and also many other features are supported.
+
+## Avalonia
+
+CompiledBindings.Avalonia brings the shared `x:Bind` and `x:Set` expression engine to Avalonia AXAML. It supports property-change observation, Avalonia properties, generated namescopes, binding modes, event bindings, converters, fallback values, and target-null values while integrating with the normal Avalonia build pipeline.
+
+The preview package is available on [NuGet](https://www.nuget.org/packages/CompiledBindings.Avalonia/1.0.19.11-preview.1):
+
+```sh
+dotnet add package CompiledBindings.Avalonia --version 1.0.19.11-preview.1
+```
+
+See the [Avalonia-specific README](source/Avalonia/README.md) for setup and usage examples, supported features, build-pipeline details, and validation information.
 
 At XAML compile time, {x:Bind} is converted into C# code. Thus you can't use it in Visual Basis projects.
 
